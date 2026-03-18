@@ -1,0 +1,26 @@
+[
+    {
+        "title": "The CRBC comprises 6,699 genomes of root bacteria",
+        "summary": "该章节构建了“作物根际细菌综合库”(CRBC)，包含6,699个高质量细菌基因组。CRBC通过纯培养和深度测序相结合的方式，成功获取了来自小麦、水稻、玉米和苜蓿根系的细菌基因组，涵盖了根际微生物的文化和非文化成分。其中，4,618个基因组来源于纯培养的细菌，总数据量为5.5 Tbp。该数据集旨在全面解析作物根际细菌的基因组序列和功能谱，为后续的微生物生态研究提供基础。"
+    },
+    {
+        "title": "The CRBC enhances crop root bacterial genome diversity and metagenomic read coverage",
+        "summary": "研究表明，CRBC显著提升了作物根际细菌的基因组多样性和测序覆盖率。通过对公共数据库（NCBI、IMG/M、ENA、GTDB）的细菌基因组进行系统性调查，发现仅有极小比例（<1%）的基因组来源于作物根，且主要集中在六个门和三十三个纲。将CRBC基因组与公共数据库中的作物根基因组进行比较，利用95%平均核苷酸身份（ANI）阈值，合并后的基因组总数达到3,044个不同物种，CRBC贡献了2,318个物种，显著增加了作物根际细菌的物种多样性。"
+    },
+    {
+        "title": "CRBC genomes harbor diverse functions and metabolite genes for crop growth benefits",
+        "summary": "CRBC菌群基因组资源揭示了其在促进作物生长的多样功能和代谢基因谱。研究系统性分析了CRBC及其已发表作物根际细菌的基因组数据，发现菌群普遍具备营养利用、植物激素生物合成和对生物/非生物胁迫抵抗等PGP相关基因。CRBC包含1817个未定义的细菌物种，其中包含3044个代表性细菌，并识别出2212个具有ANI低于95%的CRBC独特细菌，主要分布在作物根际菌群中，表明CRBC菌群在作物根际生态系统中具有显著的生物多样性和潜在功能。"
+    },
+    {
+        "title": "Conserved genetic characteristics of root microbiomes across multiple crop species grown in diverse soils",
+        "summary": "研究对332个根际示踪基因组数据（平均深度30.4 Gbp）进行了系统分析，涵盖14个数据集，共计14个作物及不同土壤背景。结果表明，移除宿主基因后，根际微生物基因库已达到饱和状态，非冗余基因数量远高于对应宿主（平均13.2-55.4倍）。分析显示，根际微生物基因组中约23.8%无法通过京都百科全书进行标注。这些数据表明，根际微生物群落存在高度保守的遗传特征，且其基因库规模远大于宿主，为深入理解根际生态系统提供了关键证据。"
+    },
+    {
+        "title": "The CRVC reveals unreported viral genus-level clusters and enhanced viral genetic diversity in crop root ecosystems",
+        "summary": "该研究通过整合公开数据库和自身构建的 29.5 百万根系 metagenome 序列，系统检索并鉴定出 9,736 个非冗余病毒基因组，命名为 CRVC。CRVC 主要由噬菌体组成，约 95.3% 的基因组表现出潜伏性（71.0%）。研究利用 geNomad、VirSorter 和 DeepVirFinder 筛选，并识别出 723 个高质量的完整病毒基因组，基于 DTR 或倒转端重复。这一发现表明，根系生态系统中存在大量未报告的病毒基因组，并显著增加了病毒的遗传多样性，为根系微生物群落的病毒相互作用研究提供了关键数据。"
+    },
+    {
+        "title": "Phage-bacteria interactions in crop root ecosystems",
+        "summary": "研究利用CRVC和IMG/VR数据库分析作物根系生态系统中噬菌体丰度，发现根系微生物组中噬菌体相对丰度显著高于对应土壤（meanroot = 0.00645%，meansoil = 0.00002%），该现象在14个不同土壤来源和作物物种的数据集中均保持一致。使用IMG/VR数据库进行分析结果亦相似。CRVC数据库揭示了1,572个未报告的噬菌体属级基因组簇，并展现了它们与作物根系细菌基因组之间的关联，表明作物根系微生物组中存在丰富的未知的噬菌体多样性。"
+    }
+]

@@ -1,0 +1,30 @@
+[
+    {
+        "title": "Volumetric imaging of ultrastructure across the eukaryotic tree",
+        "summary": "该章节评估了ExM（U-ExM）在不同微生物真核生物的超微结构成像效率和适用性。通过对超过200种来自不同真核类群的物种进行研究，利用化学固定法（部分采用cryopreservation）对200种物种进行成像，成功展示了微生物真核细胞的整体结构，包括细胞骨架和膜相关器器。U-ExM作为一种ExM协议，在分析具有不同生理和细胞表面生物化学特征的微生物真核生物方面表现出高效性。该研究为大规模的微生物真核生物超微结构成像提供了可行方案，并验证了U-ExM在不同真核生物中的应用价值。"
+    },
+    {
+        "title": "Diversity and complexity in the organization of microtubule arrays",
+        "summary": "该章节研究了不同生物类群中线粒体（MT）阵列的多样性和复杂性。通过广泛的α/β-突泡抗体检测，发现MT组织模式在不同生物类群中存在共性，包括菌类真核生物的单/多重突泡阵列。在*Eutreptiella gymnastica*中，观察到平行突泡阵列，可能支撑其细胞形态的柔韧性和适应性。此外，该物种存在围绕鞭柄口袋颈部的突泡“套管”。与*Eutreptiella*的突泡阵列不同，藻类中的突泡阵列更复杂，具有不同方向的多重阵列。这些发现表明，突泡阵列的组织方式在真核生物中具有高度多样性，并与细胞功能密切相关。"
+    },
+    {
+        "title": "A centrin-based network is a defining feature of many microbial eukaryotes",
+        "summary": "本章节揭示了基于中心蛋白的网络是许多微生物真核生物的关键特征。研究发现，中心蛋白在许多微生物真核生物的基底体、鞭毛或纤毛结构中普遍存在，这与其作为钙结合蛋白（EF-hand超家族）的特性相符。通过免疫荧光显微镜观察，发现不同微生物真核生物（如旋藻、欧珠藻和*Takayama helix*）的鞭毛结构存在多种顺式修饰，包括谷氨酰胺化和谷氨酰化（旋藻）以及谷氨酰化（*Takayama helix*）。这些结果强调了中心蛋白在微生物真核生物细胞骨架中的重要作用，并为进一步研究其功能机制提供了基础。"
+    },
+    {
+        "title": "Architectural features of dinoflagellate chromosome and spindle organization",
+        "summary": "Dinoflagellate染色体和纺锤体组织具有独特结构，主要源于病毒/细菌组蛋白的水平遗传导致原生组蛋白丢失。染色体永久性凝集并呈结晶状态，呈现出独特的带纹模式，通过U-ExM技术在*Prorocentrum*和*Karenia*中分别观察到193nm和160nm的带纹间隔。U-ExM技术揭示了细胞间变异和物种间差异，可能反映了细胞周期或物种特异性信号。该染色体结构对dinoflagellates的转录、复制和染色体分离（dinomitosis）过程产生重要影响。"
+    },
+    {
+        "title": "Centrin-based structural diversity in dinoflagellates",
+        "summary": "该研究扩展了对旋藻中中心蛋白（centrin）结构多样性的分析，揭示了多种独特的定位模式。研究发现，在 *Protoceratium reticulatum* 中，中心蛋白围绕横鞭轴索缠绕，并与鞭毛收缩相关的R纤维共定位，尤其在表现出中心蛋白鞭毛的物种中（如表S1所示），提示中心蛋白可能参与鞭毛动态收缩和整体运动。此外，中心蛋白的定位距离基底体因物种而异，在 *Amphidinium carterae* 中，中心蛋白位于 striated collar内，表明中心蛋白可能与基底体周围的 striated collar有关联。"
+    },
+    {
+        "title": "Evolutionary distribution of cytoskeletal features across dinoflagellates",
+        "summary": "研究对51种二叶藻的细胞骨架特征进行进化分布分析，揭示了关键发现：广泛分布的皮质微管阵列（MT数组）是二叶藻的共性，其排列方式和密度存在多样性。另有发现，微管卷筒（tubulin spools）仅存在于Kareniaceae属 (*Karenia*, *Protodinium* sp.) 中，且仅在细胞分裂期（间期、纺锤体形成及后期）观察到，并伴随DNA和纺锤体组织，以及 cingulum 和 MT 束的形态特征。该研究利用简约法推断了细胞骨架结构的起源和丧失，初步阐明了生态和环境压力对二叶藻进化轨迹的影响。"
+    },
+    {
+        "title": "Cytoskeletal diversification and specialization in mixed ciliate-dominated cultures",
+        "summary": "本章节展示了利用U-ExM方法对来自东京湾非无菌水样混合微生物群落进行细胞骨架分析。研究识别出至少四种纤毛生物 (*Euplotes rariseta*, *Lacrymaria* sp., *Vorticella* sp., 可能的 *Pseudourostyla*) 以及一种原生动物 (*Flabellula* sp.)。在 *E. rariseta* 中，发现中心蛋白（centrin）局部化在基底体，并与PARA口膜和膜样体（AZM）之间存在额外的纤维，表明一种新的中心蛋白排列方式。该研究表明U-ExM方法可用于分析非无菌环境中的微生物群落，为理解复杂微生物生态系统中的细胞骨架多样性提供了新的视角。"
+    }
+]

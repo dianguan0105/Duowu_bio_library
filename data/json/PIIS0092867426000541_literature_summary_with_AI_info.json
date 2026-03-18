@@ -1,0 +1,42 @@
+[
+    {
+        "title": "Global genome and culture collection of the *Bifidobacterium infantis-longum* species complex",
+        "summary": "研究团队构建了全球范围内的 *Bifidobacterium infantis-longum* 复杂物种基因组数据库，包含4,098个高质量基因组，主要由2,875个元基因组（MAGs）和1,223个孤立菌株组成。这些基因组来源于48个国家，包括Early-Life Gut Genomes和Unified Human Gastrointestinal Genome等公共数据库，并补充了来自Baby Biome Study和CHAIN多中心队列的*de novo* MAGs。通过对所有基因组进行严格的质量控制（CheckM2完整性>90%，污染<5%，利用GUNC检测奇数并使用MDMcleaner处理MAGs），显著增加了BIL复杂物种基因组的覆盖范围，几乎将公共数据库数量翻倍。"
+    },
+    {
+        "title": "Population structure of the BIL species complex",
+        "summary": "BIL 物种群系研究揭示了复杂的种内结构。基于核心基因组的ML推断，BIL群体清晰分裂为 *B. infantis* (BI) 和 *B. longum* 复杂群 (BL complex)，类型菌株的定位证实了这一划分。BL complex进一步分为 *B. longum* subsp. *longum* (BL) 和 *B. longum* subsp. *suis*/*suillum* (BS) 两个亚种，以及一个独立的 clade，暂命名为 *B. longum* subsp. X (BX)。该四类结构在限制性基因组分析后仍保持稳健，并经由基于wgANI的全基因组推断得到验证。研究数据表明，BIL群系存在至少四个明确的种内分支。"
+    },
+    {
+        "title": "Speciation of BIL into BI and BL as distinct species",
+        "summary": "基于分子系统学和 ANI距离分析，研究发现BIL复杂体正在经历物种分化过程，BI被确认为BIL复杂体的祖先。BI的基因组大小和编码基因数量显著高于BL等同伴（图S4A, S4B）。BI中存在大量假基因（图S4C），且核心基因组间存在重组屏障（图S4D，表S1），表明BI经历着不同的适应性进化和近缘共生分化。这些证据支持BIL复杂体正在发生物种分化，并为*B. infantis*和*B. longum*复杂体的分类提供了依据。"
+    },
+    {
+        "title": "Distinct epidemiological patterns of BIL species",
+        "summary": "BIL 物种存在明确的流行病学模式差异。BL  clade 在成人肠道样本中占比极高（47.44%），且统计显著（q = 3.53 × 10⁻²²⁸），而 BI clade 主要存在于婴儿（<1 岁）中（95.48%），且统计显著（q = 1.45 × 10⁻¹⁶⁴）。BS clade 显著富集于动物相关样本（7.88%），统计显著（q = 8.04 × 10⁻⁴⁴），而 BX clade 则主要存在于母乳和口腔微生物群等非肠道环境中（8.77%），统计显著（q = 1.06 × 10⁻¹⁷）。通过对 4,730 个欧洲、北美及非洲、亚洲低收入国家肠道样本的 BI 和 BL 亚种分布进行地理和时间分析，证实了这些 clade 的特定宿主关联性。"
+    },
+    {
+        "title": "Distinct functional variation distinguishes BI from BL complex species",
+        "summary": "研究利用 BIL pangenome分析BI和BL复杂物种，发现两者存在显著的表观功能差异。PCA分析显示BI的基因多样性显著高于BL复杂物种，且64.4%的基因富集于BI，35.6%富集于BL。进一步分析发现，BI编码的代谢基因数量显著高于BL，且BI富集基因比例达到17.4%，是BL的2倍。这些BI富集基因主要参与氨基酸、糖类和维生素的代谢途径，表明BI在代谢功能上具有显著优势，可能驱动了BI和BL的物种分化和宿主适应。"
+    },
+    {
+        "title": "Massive expansion of genetic diversity within BI strains unveils biogeographic stratifications",
+        "summary": "研究发现，BI菌株展现出显著的菌株多样性，与BL菌群形成鲜明对比。通过FastBAPS和PopPUNK分析，BI菌株被划分成至少10个主要谱系，而BL菌群则仅分为四个谱系，与BL菌群的三种亚种相符。关键在于，BI菌株谱系与基因来源的地理位置高度相关，表现出极强的生物地理分层现象，尤其是在宿主来源基因中，它们倾向于仅与同一（亚）大陆的基因群集在一起。这一结果表明BI菌株的进化和地理分布存在复杂的生物地理学模式。"
+    },
+    {
+        "title": "Genetic signatures of geo-specific BI lineages reveal metabolic adaptations to local diet",
+        "summary": "研究人员利用GWAS分析，识别了地理特定菌株亚群（BL subspecies和MAG/孤立菌株类型）的遗传特征。通过对BAPS聚类产生的地理线索进行Scoary分析，发现两种益生菌菌株线索显著富集了代谢基因，且基因富集之间存在较小重叠。具体而言，两种菌株均比其他 commensal 菌株线索拥有更多富集代谢基因，表明不同地理线索在代谢适应方面存在显著差异。分析集中于富集度超过15%的基因，并参考了表S3和图6A。"
+    },
+    {
+        "title": "Geo-specific BI lineages are candidates for probiotics or LBPs targeting children in LMICs",
+        "summary": "本研究通过PopPUNK聚类，识别出36个地理特定肠杆菌肽（BI）菌株，分别在东非、西非和南亚地区占据主导地位。这些菌株，包括先前报道的孟加拉国菌株Bg_2D9，被认为是潜在的婴幼儿益生菌或局部益生菌候选者，因其优异的适应性和定植能力。Bg_2D9的基因组分析揭示，其优势来源于两个独特的基因簇，其中包含关键的*Mna*途径，该途径在47.17%的菌株中存在，表明该途径并非在所有BI菌株中都保守。研究结果为开发针对特定地理区域婴幼儿益生菌提供了重要依据。"
+    },
+    {
+        "title": "Current BI probiotic strains do not reflect commensal diversity or naturally colonize infants",
+        "summary": "现有益生菌（BI）菌株主要来源于1950-60年代德国和美国婴儿粪便分离的少量近缘菌株，如EVC001和DSM 20088，它们基因组高度一致（100% ANI）且属于单一克隆谱系“probiotic 1”。此外，还有“probiotic 2”和“probiotic 3”两个近乎完全相同的克隆谱系。\n\n研究发现，这些益生菌菌株未能反映全球婴儿自然循环的 commensal 菌株多样性，且未在未接受益生菌补充的现代婴儿粪便中发现。 仅在益生菌补充后检测到 MAG（未知菌株）或在与益生菌使用相关的血流感染中发现菌株（如Infloran）。 这一结果表明，长期广泛使用的益生菌菌株与婴儿肠道菌群的真实情况存在显著差异。"
+    },
+    {
+        "title": "Optimized quantitative PCR primer targets beyond HMO genes for distinguishing BIL subspecies",
+        "summary": "现有基于qPCR的BIL亚种区分方法，传统上依赖HMO基因簇内的特定引物，如*nanH2*，但因菌株间HMO簇显著差异导致引物失效。研究发现，针对*nanH2*和*gltB*的现有引物，在BI菌株中仅有94.1%和44.9%的覆盖率，且存在显著的交叉反应，导致敏感性低（最高55.1%假阴性）和特异性差（最高99.1%假阳性）。其他常用引物（Blon_0561, Blon_0915, SAMN04489749_2042）的特异性也较低，分别为86.0%、35.5%和29.1%。这些结果表明，基于HMO基因簇的qPCR引物在BIL亚种区分中存在局限性。"
+    }
+]

@@ -1,0 +1,50 @@
+[
+    {
+        "title": "A compendium of 2,533 food-associated metagenomes for integrative microbiome analysis",
+        "summary": "该研究整合了1,950份来自MASTER EU Consortium的食品微生物群测序数据，并补充了583份公开数据，共构建了2,533份食品相关 metagenome。 这一数据集涵盖59个数据集，来自50个国家，时间跨度为十年。 与非MASTER样本相比，MASTER样本增加了334%的样本数量，并显著提高了测序深度（MASTER：6.7 Gb ± 6.3 Gb/样本，非MASTER：3.0 Gb ± 5.8 Gb/样本，Wilcoxon rank sum test *p* < 0.001）。 所有样本均采用先进的管道进行多层次 metagenomic 分析，生成了标准化元数据 cFMD，为食品微生物群研究提供了大规模、高分辨率的数据资源。"
+    },
+    {
+        "title": "Broadening the phylogenetic diversity of foodassociated bacterial species",
+        "summary": "通过对10,112个 prokaryotic MAGs进行分析，研究发现1,036个SGBs属于13个界，显著拓展了食物相关细菌的系统发育多样性。Actinomycetia、α-、β-和γ-Proteobacteria这六个类群贡献了92%的MAGs和78%的SGBs，是多样性扩张的主要驱动因素。同时，研究利用超过2,500个标准化的食物元基因组数据（cFMD），扩大了样本数量至51个国家，涵盖15个食物类别，为食物微生物的系统发育研究提供了更广泛的资源。"
+    },
+    {
+        "title": "Expanding the genomic diversity of typical foodassociated bacterial species",
+        "summary": "研究发现，其中535个典型食品相关细菌（SGBs）已获得物种级别分类，占比超过一半，这些是已知SGBs（kSGBs）。来自kSGBs的7,961个MAGs中，67%来源于乳品，对应于312个kSGBs，占样本总数的65%。乳品中重建最多的物种包括*Lactococcus lactis* (672 MAGs)、*Streptococcus thermophilus* (448) 和 *Lacticaseibacillus paracasei* (415)。LABs占了整体最大的15个SGBs中的12个。此外，乳品中还发现了*Staphlyococcus equorum*、*Brevibacterium aurantiacum*等非LAB物种，其中*Flaviflexus ciconiae*此前仅在*Ciconia boyciana*中发现。"
+    },
+    {
+        "title": "Half of food microbes represent uncultured, unexplored species",
+        "summary": "该研究发现，食物微生物组中约半数（501个）未被培养且未有参考基因组的未知微生物组物种（uSGBs）极大地增加了食物微生物组的多样性，导致总分支长度增加95%。这些uSGBs包含2127个食物MAGs，占总数21%，且高达46%的样本未能在属水平进行鉴定。uSGBs分布广泛，几乎涵盖所有食物类别（除非发酵鱼类外），且在乳制品、发酵饮料和发酵种子中，未有参考基因组的比例高达49%、42%和45%，显著高于其他类别，表明这些未被充分研究的微生物组物种在食物微生物组中占据重要地位。"
+    },
+    {
+        "title": "More than half of unknown food species are not detected in other environments",
+        "summary": "研究发现，超过半数（58%，*n* = 290）未知的食物相关SGB（ufSGBs）未在其他环境中被检测到。这些ufSGBs共包含534个MAG，来自327个样本，主要分布于Bacillota（121）、Pseudomonadota（88）、Actinomycetota（53）和Bacteroidota（16）等界。ufSGBs主要与发酵鱼类（平均5.8个MAG/样本）、水果蔬菜（1.3个MAG/样本）和发酵种子（1.2个MAG/样本）相关，来源多样，包括奶酪（74个）、奶酪 brine（45个）、水 kefir（34个）、后处理蔬菜（19个）和滑斑鱼（18个）。ufSGB98380是重建度最高的ufSGB，来自多种水 kefir样本。"
+    },
+    {
+        "title": "Food categories have distinctive quantitative microbial traits",
+        "summary": "通过MetaPhlAn 4定量分析，识别出29,969个SGB（微生物群落单元），其中3,622个SGB在至少一个食物样本中被检测到。不同食物类别间的α多样性存在显著差异，非发酵鱼类拥有最高的香农指数（2.3），其次是发酵根茎类（2.1）、肉类（2.0）、发酵种子（2.0）、发酵豆类（1.9）和水果蔬菜（1.8）。发酵食品类别与非发酵食品类别相比，多样性水平显著提升。该研究通过定量微生物特征分析，揭示了食物类别间的微生物群落差异。"
+    },
+    {
+        "title": "Highly prevalent species determine subgrouping within food categories",
+        "summary": "基于25个最常见的SGB，样本分类与食物类别呈现显著关联（图4D）。地理位置（大陆和国家级别）也影响了类别分群，但应视为类别与地理来源的关联，而非普遍性。\n\n在特定类别内，乳制品分成了多个亚群：以*L. lactis*和*L. cremoris*为主，常见于荷兰型和蓝奶酪；另有一群以*S. thermophilus*、*L. paracasei*或*L. helveticus*为主，并与*L. delbrueckii*等菌株共现，例如在Fontina奶酪或莫扎雷拉中。牛奶开菲拉中，*L. kefiranofaciens*和*L. kefiri*共存，而水开菲拉则以*L. paracasei*、*L. satsumensis*和*L. hilgardii*为主。"
+    },
+    {
+        "title": "Food-specific microbial signatures encompass known and unknown species",
+        "summary": "研究通过分析差异表达的嗜热菌群基因组（SGBs）识别了食物特异性微生物谱。在发酵肉类中，发现 *L. sakei*、*S. equorum* 和 *L. curvatus* 具有显著特征；非发酵肉类富集了 *Pseudomonas fragi* 三个 SGB，与肉类腐败有关。发酵豆类和种子则富含 *Bacillus* 属 SGBs，表明该属在食品发酵中具有重要作用。研究利用“具体性值”评估了每个 SGB 的显著性，并定义了 SGB 丰富度得分，为理解不同食物发酵过程中的微生物组成提供了关键信息。"
+    },
+    {
+        "title": "Food and human microbial species overlap more in infants than adults",
+        "summary": "研究分析了19,833个人类肠道和口腔样本，发现1,409种食物相关细菌（SGBs）同时存在于食物和人类环境中。其中，816种食物相关细菌在样本中被检测到，平均每人样本约5-4个。研究表明，食物微生物与粪便微生物的重叠程度远高于口腔微生物，这一现象在所有年龄段都显著（p < 1e-100）。更重要的是，在西方化人群中，食物微生物与人类微生物的重叠数量显著高于非西方化人群（p < 1e-60）。这一发现提示食物摄入对人类肠道微生物群的塑造作用。"
+    },
+    {
+        "title": "Identification of common strains between food and human microbiomes",
+        "summary": "该章节利用StrainPhlAn分析，揭示了食物微生物群与人类微生物群之间存在共存的菌株模式。研究发现*L. paracasei*在乳制品、发酵饮料和水 kefir 中广泛分布，其菌株与人类微生物群在进化树上存在重叠，尤其水 kefir 菌株形成三个地理独立且近缘的亚树。欧洲奶酪（n=80）定义了Clade Ch1，包含来自多种来源的菌株，暗示了工业化生产的共同起源。此外，阿斯图伦奶酪与亚洲发酵羊乳菌株形成的Clade Ch2也表明了菌株的地理传播。研究表明，人类菌株与食物菌株的同源性高达57%，食物是人类微生物群最可能的来源。"
+    },
+    {
+        "title": "Fungal taxa are widespread members of food metagenomes",
+        "summary": "研究人员通过宏基基因组（MAG）分析，发现了真菌在食品类宏基因组中的普遍存在。通过对787个真菌MAG进行分析，重建了108个真菌SGB（单基因组构建），总共78 kSGB和30 uSGB。其中，*S. cerevisiae* 是最常见的SGB（191 MAG），主要来源于发酵饮料，其次是*D. hansenii*组1（130 MAG）和*Penicillium roqueforti*。研究样本涵盖乳制品（401 MAG）、发酵饮料（233 MAG）以及其他八个食品类别（153 MAG），总共分析了超过1300个MAG，证实了真菌在各种食品宏基因组中的重要组成部分。"
+    },
+    {
+        "title": "Strain-level profiling of S. cerevisiae enables integration of metagenomes with isolate genomes",
+        "summary": "本章节通过StrainPhlAn对*S. cerevisiae*进行物种分化分析，整合了157个发酵菌株（LSF和SSF）的基因组数据与食品和人类元基因组。分析结果显示，424个菌株呈现出与食物类型和地理位置相符的结构化分布，确立了“Sake/Asian”等明确菌群。葡萄酒菌株主要分布在“Wine-1”和“Wine-2”两个集群中，其中“Wine-2”主要来自澳大利亚自发发酵葡萄酒。该研究为元基因组分析提供了关键的菌株层级信息，并验证了发酵菌株的多样性与食品生产过程的关联。"
+    }
+]

@@ -1,0 +1,22 @@
+[
+    {
+        "title": "The root microbiota is correlated with tiller number in a field-grown rice population",
+        "summary": "本研究通过对182个稻作物品种的根际微生物群落和 tiller 数量进行分析，发现根际微生物群落与稻米 tiller 数量密切相关。利用 16S rRNA 基因扩增测序，共获得 18,449 个 ASV，分析了 2,128 个根样本。在田间 I 的线性回归模型中，根际微生物群落、稻作物品种分别解释了 tiller 数量的 28.2% 和 26.9% 的变异，而两者交互作用解释了 21.5% 的变异，表明根际微生物群落在解释稻米 tiller 数量变异方面具有重要作用，与植物基因型并列重要。"
+    },
+    {
+        "title": "Root microbiota isolates regulate rice tiller number",
+        "summary": "研究发现，来自Roseateles、Piscinibacter、Exiguobacterium、Burkholderia和Pleomorphomonas五种菌属的根真菌异株显著调控水稻分蘖数。具体而言，与负相关菌属的Exiguobacterium R2567、R1275、R1870、Burkholderia R2488和Pleomorphomonas R1405相比，通过实验室inoculation，这些菌株分别将水稻分蘖数降低13.6%–35.2%，且在FDR调整p<0.05的Wilcoxon rank-sum test下均表现出统计学显著性。研究结果表明，特定根真菌异株的调控在水稻分蘖数调节中发挥关键作用。"
+    },
+    {
+        "title": "Exiguobacterium R2567 and Roseateles R780 regulate",
+        "summary": "研究发现 *Exiguobacterium* R2567 和 *Roseateles* R780 通过调控水稻 SL 途径，调节水稻分蘖数量。研究者观察到 SL 途径的四种细菌群落组成受到水稻 SL 途径的调控，其中促进分蘖的 *Roseateles* 和 *Piscinibacter* 菌种在 SL 基因突变水稻中富集，而抑制分蘖的 *Exiguobacterium* 和 *Pleomorphomonas* 菌种则减少。通过 FDR 校正的 Wilcoxon rank-sum test，相关差异具有统计显著性 (FDR adjusted *p* < 0.05)。研究进一步检测了水稻 OsD53 蛋白表达水平，表明细菌干预了水稻 SL 信号传递。"
+    },
+    {
+        "title": "Exiguobacterium R2567-derived compound activates the SL signaling pathway and regulates tiller",
+        "summary": "*Exiguobacterium* R2567 提取物激活了 SL 信号通路，并调节了水稻 tiller 数量。研究发现，*rac*-GR24 诱导 OsD53 蛋白降解，*Exiguobacterium* R2567 提取物也产生类似但较小的降解效应。通过生物活性引导分馏，成功分离并鉴定出活性分子 S6，其质谱精确质量值为 *m/z* 211.1440 (*M + H]+*）。该分子能够诱导 OsD53 蛋白降解，证实了 *Exiguobacterium* R2567 及其提取物通过调控 SL 信号通路影响水稻 tiller 发育。"
+    },
+    {
+        "title": "Cyclo(Leu-Pro) regulates tiller number through binding with the SL receptor OsD14",
+        "summary": "Cyclo(Leu-Pro)直接与OsD14受体相互作用，调控 tiller 数量。通过 MST、BLI 和 YLG 酶促实验，分别测定了 cyclo(Leu-Pro) 与 OsD14 的 $K_d$ 值，均为 2.56 μM ± 0.15 μM，与 rac-GR24 的 $K_d$ 值 (2.15 μM) 相似。此外，cyclo(Leu-Pro) 不与 OsKAI2 受体结合，且未诱导 OsKAI2 基因表达，显著性差异 (FDR adjusted p < 0.05, Wilcoxon rank-sum test)。这些结果证实 cyclo(Leu-Pro) 通过直接结合 OsD14 介导 tiller 抑制作用。"
+    }
+]

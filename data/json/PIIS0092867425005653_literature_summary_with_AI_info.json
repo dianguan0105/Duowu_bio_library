@@ -1,0 +1,18 @@
+[
+    {
+        "title": "Detection of *N*-acyl lipids in public data",
+        "summary": "本研究开发了MassQL查询语言，用于筛选GNPS数据库中的1.2亿MS/MS谱图，识别*N*-酰脂。MassQL针对64种胺类和氨基酸头段与64种脂肪酸（2-30碳，最多4个不饱和键）进行了筛选。筛选结果表明，41种头段在LIPID MAPS、LipidBANK或SwissLipids等常用数据库中未被充分记录，提示现有公共代谢组数据中可能存在未充分报道的*N*-酰脂。该方法有效提升了公共数据中*N*-酰脂的检测能力，为后续研究提供了基础。"
+    },
+    {
+        "title": "Demonstrating the utility of the *N*-acyl lipid resource— *N*-acyl lipids in relation to HIV, immune, and cognition status",
+        "summary": "本研究利用新构建的 *N*-酰基脂质MS/MS库，对HIV感染者认知功能研究中的*N*-酰基脂质进行标注。研究发现，在人源免疫缺陷病毒（HIV）感染者（PWH）和未感染者（PWoH）的队列中，特定*N*-酰基脂质（尤其是含有短链脂肪酸连接的组胺类脂质，如组胺-C2:0、组胺-C3:0和组胺-C6:0）水平显著升高（PWH vs. PWoH，Mann-Whitney U test，p<0.004）。该研究为利用*N*-酰基脂质库进行生物标志物发现提供了一个案例，并揭示了肠道菌群对PWH认知功能的影响机制。"
+    },
+    {
+        "title": "Microbial producers of HIV-associated histamine *N*-acyl lipids",
+        "summary": "研究发现，在HIV感染者（PWH）的HNRC样本中，通过测序识别出潜在的组分微生物，并进行代谢物共现分析。尽管先前培养的微生物产生过二羧酸-C2:0和二羧酸-C4:0等聚酰胺*N*-酰脂，但未检测到微生物产生的*N*-酰基组分，引发对组分组分是否由微生物产生以及可能涉及的微生物的疑问。多组学分析（mmvec）揭示了PWH与健康对照（PWoH）之间显著的微生物-代谢物共现趋势，尤其对组分组分（组分组分-C2:0和组分组分-C3:0）的概率更高。该研究为探索微生物在HIV相关组分组分产生中的作用提供了关键线索。"
+    },
+    {
+        "title": "Immunomodulatory activity of *N*-acyl lipids",
+        "summary": "该章节研究了*N*-酰脂对CD4+T细胞极化作用的影响，通过检测Foxp3、Tbet和RORγT等关键转录因子表达，评估了其在Treg、Th1和Th17细胞分化中的作用。研究发现，特定*N*-酰脂与HIV感染和神经认知障碍状态相关，且在粪便样本中检测到其存在。利用线性混合效应模型分析，部分*N*-酰脂在区分HIV感染者和未感染者、以及神经认知障碍者和正常者方面表现出统计学显著性（p值未给出，但图示表明部分显著）。该研究揭示了*N*-酰脂在免疫调节和与HIV/神经认知障碍相关性方面的潜在作用。"
+    }
+]

@@ -1,0 +1,18 @@
+[
+    {
+        "title": "Genome landscape",
+        "summary": "该章节揭示了巨型栉虫潮解鱼 (*H. gigas*) 基因组的整体特征。通过488.57 Gb HiFi-CCS测序数据和1.54 Tb Hi-C数据，完成了基因组的组装，获得466.11 Kb的N50，总大小13.92 Gb。97.15%的序列被锚定到31个伪染色体上。基因预测结果显示，共有27,881个蛋白编码基因，其中67.30%表达。研究发现，巨型栉虫潮解鱼的 introns显著延长，主要原因是重复序列插入。该基因组组装质量高，映射率高，为后续研究提供了基础。"
+    },
+    {
+        "title": "Population structure of *H. gigas* within the MT: Homogeneous populations across depths, years, and locations",
+        "summary": "本研究对海星氏虾 (*H. gigas*) 在蒙大拿山脉（MT）的种群结构进行了基因组分析。共收集了622个个体，包括来自MT的510个、来自YT的94个和来自CBSC的18个，并使用*H. dubia*作为外群进行基因组测序。分析结果表明，MT区域内的海星氏虾种群呈现出高度同质性，在深度、年份和地理位置上均未观察到显著的遗传结构差异。基因组数据量为245.97 TB，并生成了31个伪染色体级别的组装图，展示了基因密度、GC含量和SNP密度等关键基因组特征。"
+    },
+    {
+        "title": "Population differentiation, natural selection, and demography of *H. gigas* from three hadal features",
+        "summary": "本研究通过分子分析揭示了深海巨型鳕（*H. gigas*）三种深海特征区域（MT、YT、CBSC）的人群结构。NJ树和PCA分析表明CBSC群体与MT和YT群体存在显著遗传差异，且CBSC的线粒体单核苷酸变异序列未在MT和YT群体中发现。YT群体内部存在两类亚群：YT-A（51个个体）与MT群体紧密关联，而YT-B（43个个体）则分散在MT群体中。 迁移率推断显示，从MT到YT的迁移率远高于从MT到CBSC的迁移率（约22倍）。IBD测试进一步证实遗传差异与地理距离相关，提示三种深海特征区域之间存在复杂的种群动态和自然选择压力。"
+    },
+    {
+        "title": "Host-symbiotic interactions contribute to adaptation to the high hydrostatic pressure and food-limited environment",
+        "summary": "*海参* (*H. gigas*) 的适应高深压和食物限制环境，与共生细菌息息相关。通过测序分析，鉴定出44个与*H. gigas*共生的MAG，其中*Psychromonas*菌株在所有个体中普遍存在，平均占主导地位26.97%。16S miTags和MetaPhlAn4分析均证实*Psychromonas*的丰度极高（分别为69.31%和85.81%）。值得注意的是，*Psychromonas*在马里亚纳海沟环境研究（MEER）数据集中缺失，与其他相关研究也未发现，表明该菌株可能在*H. gigas*的深海适应中扮演关键角色。"
+    }
+]

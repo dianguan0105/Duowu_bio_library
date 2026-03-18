@@ -1,0 +1,46 @@
+[
+    {
+        "title": "Tree-of-life scale genotype-habitat association reveals conserved protein families as putative CFs",
+        "summary": "本研究旨在揭示树状物种尺度的基因组-栖息地关联，并识别潜在的定植机制（CFs）。研究者筛选了9475个高质量基因组（来自208K基因组池），包含文化培养和 metagenome 组装基因组，以确保跨物种的基因组比较准确。通过构建定制的对齐方法，研究者对比了人类和小鼠肠道微生物的基因组与环境栖息地的基因组，识别了具有共性且保守的蛋白质家族，作为潜在的定植机制的候选基因。该研究利用大规模基因组数据，为理解肠道微生物群的遗传基础提供了新的方法。"
+    },
+    {
+        "title": "Taxonomically diverse CFs largely overlap between human and mouse gut microbes",
+        "summary": "该研究发现，人类和小鼠肠道微生物中，共性代谢功能（CFs）的种类高度重叠，占总CFs的约37%。其中，9个CFs仅存在于人类微生物中。部分CFs与培养依赖性相关，分别在孤立菌株和MAG集中存在（16和13个）。这些CFs对“查询蛋白覆盖”参数变化具有鲁棒性。\n\nCFs在肠道微生物中高度富集，部分CFs覆盖了超过90%的肠道MAG。非肠道相关蛋白的分布呈现随机性，且人类和小鼠MAG的MI*Z*得分显著相关。大部分CFs之间无明显序列同源性，表明肠道微生物CFs的进化和功能具有高度的普遍性和独立性。"
+    },
+    {
+        "title": "De novo identification of CMs reveals operonic and nonoperonic functional links among CFs",
+        "summary": "研究人员通过分析79个致病异株（CFs）的基因组共现模式，识别出47个“菌落模块”（CMs）。这些CMs反映了CFs在功能上的内在关联，其中23个为多基因模块（CM#），24个为单基因模块。研究发现，在*大肠杆菌*、*嗜热菌*和*艰难梭菌*等代表性物种中，CMs与基因的操导结构（operonic）以及非操导结构共存。该研究利用基因组共现强度（pairwise coinheritance strength）进行模块化分组，并提供了详细的模块数量和组成信息（见图2B、S3、表S2及STAR方法）。"
+    },
+    {
+        "title": "CMs reveal known and novel colonization mechanisms",
+        "summary": "研究发现，细胞外多糖（CMs）富含参与多种生物过程的基因，包括核苷代谢、辅因子代谢（CM1, CM3, CF46, CF37）、转运蛋白和离子结合蛋白（CM5, CM7, CM14等）、趋化因子（CM11）和转录因子（CF38, CF7）。部分细胞外多糖包含金属离子或ATP结合功能，且CM3、CF20等具有未知功能或保守域的蛋白质。分析表明，这些CMs揭示了肠道定植的紧凑机制，涵盖了代谢位点、趋化因子和转录调控等已知过程。研究进一步强调了部分CMs功能尚未明确，需要进一步研究。"
+    },
+    {
+        "title": "Translation-related factors are among the top-scoring CMs",
+        "summary": "研究发现，在顶尖的细胞标记物（CMs）中，多个与tRNA处理和翻译相关的因子表现出显著得分。其中，CM2包含两个tRNA修饰酶，CM12包含IMPACT家族蛋白与翻译相关蛋白及YihA/YsxC的相互作用，后者直接影响核糖体组装；CF7对应YbaK，作为Cys-tRNACys deacylase发挥作用。此外，CF24_29和CF24_46对应于epoxyqueuosine reductase。这些翻译相关功能的反复出现促使研究者探索其在小鼠肠道定植中的作用。"
+    },
+    {
+        "title": "TrhP and YigZ are bona fide CFs in murine gut colonization",
+        "summary": "研究发现，*E. coli* MP1 表现出高度的肠道定植能力，与对定植能力较弱的 MG1655 形成对比。为了评估翻译相关CFs在定植中的作用，研究人员筛选了 *yigZ*、*tcdA*、*trhP* 和 *ybaK* 四个基因，这些基因均在所有研究菌株中存在，且经过*in vitro*敲除后证明非关键。序列比较显示，MP1 菌株中，*yigZ*、*trhP*、*tcdA* 和 *ybaK* 四个基因均存在与 MG1655 相比的氨基酸取代。该研究为后续评估 *yigZ* 和 *trhP* 作为肠道定植关键因子（CFs）的贡献提供了基础。"
+    },
+    {
+        "title": "Overexpression of yigZ is sufficient to enhance colonization of E. coli K12 (MG1655)",
+        "summary": "研究发现，*大肠杆菌* K12 MG1655 及其相关菌株在肠道定植能力方面存在缺陷。通过基因组比较，发现定植菌株中 YigZ、TrhP、TcdA 和 YbaK 等蛋白存在氨基酸变异。为了探究这些变异是否影响定植能力，研究人员构建了 6 个 MG1655 突变菌株，并分别导入了来自定植菌株 MP1 的 YigZ 基因增强表达。利用新开发的基因组间条纹化系统，对这些菌株的 *in vivo* 适应性进行了并行评估。初步结果表明，过表达 YigZ 能够显著增强 MG1655 的肠道定植能力。"
+    },
+    {
+        "title": "Gut adaptation is associated with greater diversity of CMs across diverse phyla",
+        "summary": "研究表明，肠道微生物群的适应性与CM多样性密切相关。TrhP和YigZ编码的CM在多种肠道菌群中广泛分布，但Verrucomicrobia中缺乏YigZ。肠道微生物基因组（包括MAG和分离菌株）编码的CM数量显著高于环境来源基因组（Figure 5B）。 进一步分析显示，在每个分类学类别内，肠道微生物编码的CM数量均大于同类物种，且CM的基因组存在距离衰减趋势（Figure 5C）。 该研究证实，肠道微生物群中CM的分布和编码模式受到适应性驱动，并与菌群多样性相关。"
+    },
+    {
+        "title": "CF distribution and conservation across the tree of life",
+        "summary": "研究扩展分析至113,103个GTDB基因组，发现突变富集（CFs）在不同界域中呈现出不同程度的分布和保守性。Fusobacteriota、Bacillota和Spirochaetota等界域平均CF数量最高，且CF富集分布在树状分类学上广泛的各个分支，而非仅限于近缘类群。这一现象表明CFs在物种栖息地适应中的作用可能在漫长的进化时间尺度上得以保守。研究发现CF基因组完整性低于GTDB基因组，暗示CFs可能存在缺失或变异。"
+    },
+    {
+        "title": "Bimodal distribution of consistently present or absent CMs across diverse species",
+        "summary": "研究发现，在多物种组装数据中，细胞因子（CFs/CMs）呈现显著的双峰分布模式。即，每个物种内，CFs/CMs 的频率呈现“常有常无”的分布，大部分基因组中该CFs/CMs 存在或缺失。对 *C. difficile* 和 *E. coli* 进行了扩展分析，794个和3533个基因组均证实了这一模式，且在CF级别上亦观察到相同的双峰分布。这种双峰分布意味着，仅通过比较近缘物种时，无法识别出CFs/CMs 的差异表达，因此需要进行基于物种树的基因型-环境关联分析。"
+    },
+    {
+        "title": "Natural allelic variations in yigZ lead to differential colonization capacity",
+        "summary": "研究发现，*E. coli* 菌株间的自然致密微球（CMs）存在基因组变异，特别是 *yigZ* 的氨基酸替代，对菌株的肠道定殖能力产生显著影响。通过分析2948个菌株，发现 *yigZ* 基因中存在两种频繁的氨基酸替代：25号位点的M25L和146号位点的H146S。这些替代物分别使 *yigZ*K12 和 *yigZ*MP1 菌株与驯化的 MG1655 菌株和宿主相关菌株 MP1 区分开来。实验表明，分别或联合过表达 *yigZ* CDS 和 promoter 区域，在 MG1655 中，能够显著改变菌株的定殖能力。"
+    }
+]

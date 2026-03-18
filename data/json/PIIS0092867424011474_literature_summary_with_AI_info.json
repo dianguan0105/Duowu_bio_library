@@ -1,0 +1,78 @@
+[
+    {
+        "title": "Cell-type clustering and annotation",
+        "summary": "利用UMAP技术对120,444个细胞的转录组数据进行可视化，观察到胚胎发育阶段的细胞分支模式，早期胚胎细胞位于分支起点，晚期幼鱼细胞位于分支外围。通过Leiden聚类方法，识别出529个细胞簇，并结合基因富集分析、ZFIN数据库和文献资料进行标注。这些细胞簇随后被整合为更高层次的组织类型。研究发现，随着胚胎发育阶段的推移，细胞簇的数量显著增加，反映了细胞分化过程中的动态变化。该分析为理解鱼类发育过程中细胞分化机制提供了关键数据基础。"
+    },
+    {
+        "title": "Single-cell image-based fate mapping of zebrafish development",
+        "summary": "该章节介绍了一种基于单细胞成像的斑马鱼发育命运映射方法，利用自适应多视角光片显微镜，结合转基因荧光标记线（如 *mezzo*:eGFP）追踪细胞动态。研究者构建了“Zebrahub”平台，实现了对斑马鱼发育过程中的细胞空间时分布的实时成像，并开源了硬件设计和控制软件以促进技术推广。尽管存在转基因标记线获取的挑战，该方法为整合单细胞转录组数据和空间分辨率信息提供了新的途径，为理解斑马鱼发育机制提供了关键数据支持。"
+    },
+    {
+        "title": "High-resolution light-sheet imaging for lineage reconstruction",
+        "summary": "该研究利用高分辨率光片成像技术（DaXi，1.0 NA）追踪快速发育胚胎中细胞的运动轨迹。通过对表达mCherry的普遍存在性组蛋白标记基因线进行成像，并结合神经网络自动识别和边界划分，成功构建了细胞分子的追踪轨迹。该方法能够处理超过1mm³的大体积样本，并实现了高精度细胞定位。 细胞追踪流程包括神经网络核苷分割和轨迹生成，并通过视频记录（S3A-S3F）验证了追踪结果的准确性。 实验结果表明，该光片成像系统在密集细胞环境中实现高分辨率、高通量细胞追踪具有显著优势。"
+    },
+    {
+        "title": "Inter-individual transcriptomic variance between sibling embryos",
+        "summary": "本章节利用单细胞RNA测序（scRNA-seq）数据，对比了同卵双胞胎胚胎的基因表达差异。通过Kullback-Leibler divergence（KLD）分析，识别了不同基因表达模式间的差异。研究发现，在12 hpf时，部分基因（如*sox11a*、*notch1a*、*dnaia2a*）在同卵双胞胎胚胎间表现出高度相似的表达谱，KLD值接近于零。该研究避免了批次效应的影响，为后续基因表达差异分析提供了可靠的基础。"
+    },
+    {
+        "title": "Time-resolved transcriptomic variability reaches a minimum at 19 hpf",
+        "summary": "时间分辨转录组变异性在19hpf时达到最低点。通过分析10-24hpf的胚胎，研究发现mpKLD分布均值较低（0.065-0.015），表明大部分基因在不同胚胎间的表达相似性较高。整体而言，mpKLD随着时间推移持续下降，且在19hpf时达到基因表达变异最小的水平，随后在24hpf时出现反弹。这种模式在不同细胞类型中也得到验证。该结果表明，在体分割结束的19hpf，基因表达调控更为紧密，从而导致转录组变异性降低。"
+    },
+    {
+        "title": "Validating transcriptomic variability",
+        "summary": "重复分析四枚胚胎（24 hpf）结果表明，高 mpKLD 值基因间的表达差异具有可重复性，约 63% 的基因在两个重复实验中都表现出高变异性。这提示某些基因的调控网络具有内在的表达差异性，大部分基因表现出低变异性。为了排除实验误差，对表现出高变异性的基因进行通路分析，发现与肌肉收缩和肌源相关的基因具有显著的表达差异，这与 24 hpf 的鱼精胚发育阶段相符。分析表明，观察到的变异性并非由实验程序所致。"
+    },
+    {
+        "title": "Transcriptomic variability among non-sibling embryos",
+        "summary": "非同源胚胎的转录组变异性分析表明，非同源胚胎的mpKLD分布比同源胚胎更偏斜，高mpKLD基因比例更高，反映了遗传变异性增加。非同源胚胎之间mpKLD值相关性显著降低，与同源胚胎（如同胞胚胎）相比，显著减少了高mpKLD基因的共享（40%和35%分别与第一个和第二个重复胚胎共享，显著低于24hpf时同胞胚胎的63%）。这一结果强调了胚胎间遗传差异对转录组变异性的影响。"
+    },
+    {
+        "title": "**Zebrahub RNA velocity recapitulates lineage formation**",
+        "summary": "利用Zebrafish的RNA velocity分析，研究人员揭示了胚胎早期（10-24 hpf）基因表达动态与早期发育分化的关联。RNA velocity向量投影在UMAP图上，成功重现了胚胎发育的时间进程，并验证了从前突脊突肌的分化轨迹（绿色星号标记）。通过构建基于RNA velocity的细胞状态转换图，研究团队成功重建了细胞状态间的过渡过程。该研究利用时间点（10-24 hpf）的单细胞测序数据，为理解鱼类胚胎发育提供了一个新的视角。"
+    },
+    {
+        "title": "Cell state transition graph analysis reveals transcriptomic cellular dynamics during embryogenesis",
+        "summary": "通过对RNA速度数据进行粗粒化，构建细胞状态转换图（图3B），研究人员揭示了胚胎发育过程中转录组的细胞动力学。该图将单细胞转录组转换建模为马尔可夫过程，分析了细胞类型和组织的分化动态。研究发现，前体细胞群向其分化状态转变，例如神经管细胞转变为神经元（图3C），而成熟细胞状态则不进行转换（例如内皮细胞）。细胞状态转换图（图3D）与已知细胞谱系（如中胚系）高度一致，并证实NMPs同时向中胚系和神经元状态转变。该图的构建和分析为理解胚胎发育过程提供了新的方法论。"
+    },
+    {
+        "title": "Image-based developmental fate-map reconstruction using in silico fate mapping",
+        "summary": "本章节利用DaXi平台的高分辨率时间序列图像数据，结合深度学习算法Ultrack进行细胞命运图谱的*in silico*重建。Ultrack在Cell Tracking Challenge Competition中表现优异，并经手动验证有效。通过Ultrack对五次胚胎发育时间序列进行细胞追踪，成功构建了高分辨率的细胞轨迹图谱（如图1G所示）。该方法克服了RNA速度预测与真实发育谱系不一致的局限性，为全面捕捉胚胎发育过程中的细胞空间时序动态提供了新的手段。数据来源于包含胚胎分化早期阶段的完整时间序列，并利用了Cell Tracking Challenge Competition中表现最佳的Ultrack算法。"
+    },
+    {
+        "title": "High-resolution time-resolved in silico fate mapping predicts time-dependent NMP fate restriction",
+        "summary": "利用HCR技术，对NMP（定义为*sox2*和*tbxta*双重表达细胞）的时空定位进行了*in silico*命运图谱分析。研究发现，在14 hpf之前，NMP细胞主要分化为 mesodermal (72%) 和 neural (28%) 组织。随后，随着时间推移，NMP的命运发生转变，在14 hpf之后，绝大多数NMP细胞（96%）整合到 mesoderm 中，仅有4%整合到 neural tube 中。该研究结果通过重现zebrafish后部发育领域模型进行了验证，为理解NMP的动态命运调控提供了关键信息。"
+    },
+    {
+        "title": "In vivo fate mapping via photoconversion confirms in silico fate mapping",
+        "summary": "通过体外光转换验证了*in silico*命运图谱实验，证实了晚期 presumptive NMP（神经肌肉谱系）区域的命运限制。实验在10hpf和14hpf分别光转换了早期和晚期NMP区域，随后追踪其后代细胞的命运。光转换的早期NMP区域细胞主要整合了表皮基底板，其后代细胞呈现出神经和表皮的命运（*n*=5动物）。晚期NMP区域的光转换在17hpf后，其后代细胞也主要整合了表皮基底板（*n*=4动物）。该研究通过光转换实验，有力地验证了*in silico*命运图谱的准确性，并揭示了NMP细胞的命运调控机制。"
+    },
+    {
+        "title": "Tissue morphodynamics constrains the fate of NMPs",
+        "summary": "研究利用动态骨骼（DMs）框架分析早期神经嵎母细胞（NMPs）的运动轨迹，识别了流体拉伸的“repeller”结构。结果表明，早期NMPs聚集于一个强烈的repeller区域，该区域内细胞之间存在快速分离的现象。该repeller的强度在12-14 hpf达到高峰，与早期NMPs的表观多能状态一致。通过对细胞流线进行拉伸计算，识别出repeller区域，并将其作为早期NMPs命运决定的关键空间环境。该研究揭示了组织形态动力学对NMPs命运的约束作用。"
+    },
+    {
+        "title": "The transcriptomic landscape of NMPs' sox2/tbxta gradient predicts their future transcriptomic state",
+        "summary": "研究发现 Sox2/Tbxta 表达梯度在早期胚胎神经决定前体（NMPs）的命运决定中起关键作用。通过 UMAP 重新投影的转录组数据，NMPs 位于前突脊节诱导区和神经管之间，并表现出 RNA 速度向向向中胚和神经流的转移。Tbxta 高表达推向 NMPs 具有中胚特征，Sox2 高表达则推向神经特征。同时，NMPs 的数量在 12-16 hpf 显著减少，经 scRNA-seq 和 *in situ* HCR 验证，Sox2 和 Tbxta 双表达细胞数量随时间下降。这些结果强调了 *tbxta* 和 *sox2* 调控 NMPs 向中胚或神经命运分化。"
+    },
+    {
+        "title": "Gene-expression dynamics suggest that early NMPs are pluripotent and late NMPs mainly contribute to the mesoderm",
+        "summary": "RNA速度分析揭示了早期和晚期神经干细胞（NMPs）在胚胎发育中的不同功能。早期NMPs（10-14 hpf）表现出向神经和中胚源分化双向的RNA速度动态，表明其具有多能性。晚期NMPs（16 hpf）的RNA轨迹则主要指向中胚源，表明其分化倾向明确。HCR技术验证了在12 hpf时，表达*sox2*和*tbxta*的细胞作为NMPs的边界。定量分析显示，晚期NMPs的细胞数量显著减少。通过UMAP投影，NMPs及其邻近细胞的RNA速度分布被可视化，进一步证实了NMPs在神经-中胚轴上的分化动态。"
+    },
+    {
+        "title": "Dissecting the molecular dynamics of NMPs",
+        "summary": "研究发现，在神经肌肉早期脉冲（NMPs）中富集表达的基因主要控制了体长调控（*cdx1a*, *lin28a*, *cdx4*, *gdf11*），并与FGF、RA和Wnt信号通路相关，这些通路对中胚层和神经诱导至关重要。特别地，多能干细胞因子*oct4*（编码的*pou5f1*）也出现在早期NMPs中。研究还观察到一种NMP亚群，表达*tbxta*和*sox2*，并与节板发育相关，提示存在多能干细胞参与早期发育。此外，NMPs在细胞周期相关基因表达上呈显著升高，表明早期NMPs的增殖增加。"
+    },
+    {
+        "title": "Beyond NMPs: Endothelial, hematopoietic, and pronephron lineages",
+        "summary": "研究通过深入分析血汉美球细胞、旁肾导管和上泌脏（LPM）的转录组数据，揭示了它们之间复杂的细胞谱系关系。研究发现，在10-14hpf的早期血汉美球细胞表达了*etv2*、*tal1*、*lmo2*等特征性基因，同时还表达了*pax2a*、*pax7*和*hand2*等旁肾祖细胞的基因，表明早期血汉美球细胞与旁肾导管和LPM存在密切联系。RNA速度分析进一步证实了这些早期血汉美球细胞向特定细胞命运发展的趋势。该研究通过整合转录组数据，深化了对鱼胚胎早期细胞谱系关系的理解。"
+    },
+    {
+        "title": "A group of early-somitogenesis LPM progenitors integrates endothelial and pronephron tissues",
+        "summary": "利用*in silico*命运标记工具追踪早期LPM前基细胞，研究发现其后代参与了多种组织的发育。通过模拟数百次命运标记实验的密度图分析（STAR），证实LPM前基细胞的后代包括：intersomitic血管（ISV）中的内皮细胞，以及 dorsal aorta和pronephron 导管中的细胞。具体而言，部分前基细胞迁移至pronephron导管，表明该细胞群体具有多能性，并参与了内皮和pronephron发育。该研究通过高通量模拟，有效降低了个体追踪错误的影响，提升了命运标记结果的可靠性。"
+    },
+    {
+        "title": "Interactive data exploration at [Zebrahub.org](http://Zebrahub.org)",
+        "summary": "Zebrahub网站开发了一个交互式数据探索平台，旨在促进Zebrahub数据集的广泛利用。该平台提供scRNA-seq数据集及光片成像时间序列视频的在线访问，用户可利用交互式工具探索基因注释、创建基因组，并分析时间序列数据。同时，平台还提供*in silico*命运标记软件，并附带详细运行指南。该平台通过整合技术和领域知识，简化了复杂高维数据的探索和分析，为研究人员提供了便捷的实验数据访问和分析工具。"
+    }
+]

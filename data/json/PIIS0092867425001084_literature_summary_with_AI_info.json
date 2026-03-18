@@ -1,0 +1,26 @@
+[
+    {
+        "title": "Microbial composition in the ISS varies by module",
+        "summary": "研究表明，国际空间站（ISS）不同模块的微生物组成存在显著差异。通过对16S rRNA基因扩增数据进行KatharoSe质量控制，构建了包含384个样本的微生物分类资源，并分析了九个模块的α多样性。结果显示，样本的“模块起源”显著影响α多样性（P < 0.05，见表S1）。尽管相邻模块共享相似的控制大气条件，但其α多样性存在差异。通过对Figures S2A和S2B的分析，表明仅凭共享的环境因素（如大气压力、温度和辐射）无法完全解释这些差异。样本间的α多样性差异较大，需要进一步研究其他影响因素。"
+    },
+    {
+        "title": "The ISS surface microbiota is derived from humanassociated microbes, lacks terrestrial free-living microbes, and is driven by use",
+        "summary": "本研究通过菌群分析发现，国际空间站（ISS）表面的微生物群系主要来源于人类相关微生物，而非地球表面的自由生活微生物。利用SourceTracker2对菌群来源进行追踪，分析表明主要来源包括人类（皮肤、口腔、鼻腔、粪便、尿液）、食物和建筑材料。由于ISS长期隔离，其微生物组成受到上述因素驱动，且未发现显著的来自地球自由生活微生物的贡献。研究对比了ISS菌群数据与公共数据集，并利用redbiom进行分析，为微生物补充、来源追踪和系统发育分析提供了数据基础。"
+    },
+    {
+        "title": "ISS demonstrates module-specific chemical signatures based on human activities",
+        "summary": "利用无靶标代谢组学分析国际空间站（ISS）表面化学指纹，共鉴定出296个正离子和281个负离子特征，其中3%（296个）和7%（23/296 + 17/281）分别通过GNPS谱库匹配和MS/MS验证。研究发现ISS表面化学物质来源于多种来源，包括工业材料（如PFAS、橡胶化学品和塑料化），表面活性剂及消毒产品，植物和食物衍生物，以及人类和动物代谢产物，以及微生物代谢产物。该研究为理解空间站环境中的化学成分提供了关键数据，并揭示了人类活动对空间站表面化学组成的影响。"
+    },
+    {
+        "title": "The ISS surface microbiota and metabolome fall at the extreme of a built environment gradient",
+        "summary": "本章节将 ISS 表面微生物群落和代谢组置于构建环境梯度极端水平，通过整合本研究的9,593个构建环境16S rRNA扩增片段数据和地球微生物项目（EMP）的769个样本，进行对比分析。研究表明，ISS表面微生物群落和代谢组的特征，反映了其独特的构建环境地位。该研究考察了南美和芬兰不同城市化程度的建筑环境，以及人类入住前后建筑的微生物群落变化，为理解人造环境对微生物群落的影响提供了关键数据，并暗示了重新引入与人类进化相关的微生物可能对缓解慢性炎症疾病有潜在作用。"
+    },
+    {
+        "title": "Metagenomic sequencing unveils human healthrelevant microbial genes and genomes on ISS surfaces",
+        "summary": "该研究通过深度测序，揭示了ISS表面的人类健康相关微生物基因组和物种，突破了16S测序的分辨率限制。分析发现，约38%的原始reads被过滤，主要由于人类宿主污染，而质量过滤比例极低(<3%)。研究利用CARD数据库检测到1065个抗生素耐药基因，平均每样本99个，且耐药基因reads与模块间存在关联性，但JLP和JPM模块例外。耐药基因的检测与16Salpha多样性呈负相关（Faith’s PD：r=-0.177，p=5.1×10⁻⁴；observed features：r=-0.163，p=1.3×10⁻³），表明耐药基因的分布可能与微生物多样性有关。"
+    },
+    {
+        "title": "Reference data-based source annotation",
+        "summary": "该章节采用参考数据驱动的代谢组学方法，对 ISS 表面检测到的代谢谱进行标注。通过与包含超过 60,000 个微生物单培养、3,500 种食品提取物、1,200 个人源细胞系和 12 种个人护理产品等庞大的公共代谢组学数据集进行比对，利用 Fast Search 工具和 microbeMASST 代码。比对参数为：质量容差 0.05 Da，最小余弦相似度 0.7，最小匹配峰数 5。 标注结果按匹配类别分为“个人护理”、“空白/质量控制”、“食品”、“微生物”、“人源细胞系”或“多重”四类。该方法有效提升了代谢网络的可视化，并为代谢物来源提供了分子层面的支持。"
+    }
+]
